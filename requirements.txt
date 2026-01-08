@@ -1,0 +1,14 @@
+joblib
+shap
+xgboost
+spacy
+language-tool-python
+textblob
+pandas
+numpy
+scikit-learn
+nltk
+textstat
+matplotlib
+scipy
+textstat
